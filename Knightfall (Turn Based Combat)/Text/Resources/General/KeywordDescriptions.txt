@@ -1,0 +1,31 @@
+keyword_sacrifice_name	Sacrifice
+keyword_sacrifice_desc	Lose some of your own health to build a proportionate amount of Bloodlust.
+keyword_bloodthirsty_name	Bloodthirsty
+keyword_bloodthirsty_desc	After filling the Bloodlust Gauge, enter Bloodthirsty mode for 2 turns. Granting greatly increased damage and lifesteal on certain attacks.
+keyword_weak_name	Weak
+keyword_weak_desc	Weak fighters take 50% increased damage from the next attack. Only affects one instance of damage.
+keyword_wound_name	Wound
+keyword_wound_desc	Wounded fighters take damage after attacking.
+keyword_poison_name	Poison
+keyword_poison_desc	Poisoned fighters take damage at the start of their turn based on the number of stacks applied.
+keyword_consume_name	Consume
+keyword_consume_desc	Instantly removes a specific Status.
+keyword_divinity_name	Divinity
+keyword_divinity_desc	Using Offensive Skills channels a unique resource called Divinity which can be spent to cast Support Skills.
+keyword_sabertooth_form_name	Sabertooth Form
+keyword_sabertooth_form_desc	Your multi-hitting attacks deal 25% additional damage.
+keyword_mammoth_form_name	Mammoth Form
+keyword_mammoth_form_desc	All incoming damage is slightly reduced. The first time you are attacked, gain 1 AP.
+keyword_eagle_form_name	Eagle Form
+keyword_eagle_form_desc	Gain 1 additional AP at turn start.
+keyword_jolted_name	Jolted
+keyword_jolted_desc	Jolted fighters take additional damage each time they are attacked.
+keyword_thorny_name	Thorny
+keyword_thorny_desc	Fighters who attack you take a small amount of damage.
+keyword_aggro_name	Aggro
+keyword_aggro_desc	Any targeted enemy attacks are forced to hit you.
+keyword_feeble_name	Feeble
+keyword_feeble_desc	Feeble fighters deal reduced damage.
+keyword_all_in_name	All In
+keyword_all_in_desc	Spends all of your AP to attack that many times.
+keyword_animal_forms_name	Druid Forms

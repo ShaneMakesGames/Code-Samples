@@ -1,0 +1,18 @@
+blood_knight_name	#bloodthirsty#Blood Knight#endkeyword#
+blood_knight_desc	Attacks #sacrifice#Sacrifice#endkeyword# health to build #bloodthirsty#Bloodlust#endkeyword#. Upon filling the gauge, they deal more damage and gain lifesteal on their attacks for 2 turns.
+assassin_name	#poison#Assassin#endkeyword#
+assassin_desc	Specializes in #weak#applying debuffs#endkeyword# and capitalizing on them to deal large bursts of damage.
+monk_name	#divinity#Monk#endkeyword#
+monk_desc	Using Offensive Skills channels #divinity#Divinity#endkeyword# which can be spent to cast Support Skills.
+druid_name	#druid_forms#Primal Druid#endkeyword#
+druid_desc	Channels different Animal Forms such as #sabertooth_form#Sabertooth <sprite=0>#endkeyword#, #mammoth_form#Mammoth <sprite=1>#endkeyword#, and #eagle_form#Eagle Form <sprite=2>#endkeyword# to flow between different fighting styles.
+sabertooth_name	Sabertooth Form
+mammoth_name	Mammoth Form
+eagle_name	Eagle Form
+brawler_name	Brawler
+fighter_name	Fighter
+tank_name	Tank
+support_name	Support
+hybrid_name	Hybrid
+risky_name	Risky
+technical_name	Technical

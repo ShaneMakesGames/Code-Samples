@@ -1,0 +1,6 @@
+item_heal_name	Healing Potion
+item_heal_desc	Restores 30% of the targets Health.
+item_ap_gain_name	Energy Potion
+item_ap_gain_desc	Gives the target 3 AP.
+item_revive_name	Revival Cocktail
+item_revive_desc	Revives the target with 40% Health.

@@ -1,0 +1,38 @@
+status_bkselfbuff_name	Bleeding Heart
+status_bkselfbuff_desc	Grants a 25% damage increase. Lasts for 3 turns.
+status_bloodthirsty_name	Bloodthirsty
+status_bloodthirsty_desc	Grants a 100% damage increase and lifesteal on certain attacks for 2 turns.
+status_moredamagebloodthirsty_name	Bloodthirsty
+status_moredamagebloodthirsty_desc	Grants a 150% damage increase. Lasts for 2 turns.
+status_defensivestance_name	Defensive Stance
+status_defensivestance_desc	Until this fighter's next turn, all incoming damage is reduced by 25%. Upon taking damage, gain a Small amount of Bloodlust.
+status_poison_name	Poison
+status_poison_desc	This fighter takes damage on turn start based on the number of stacks applied. Lasts for 2 turns.
+status_poisonblade_name	Venomous
+status_poisonblade_desc	Each time you attack an enemy, apply 1 stack of Poison to them. Lasts for for the next 3 turns.
+status_wound_name	Wound
+status_wound_desc	This fighter takes 5 damage after attacking. Lasts for 3 turns.
+status_weak_name	Weak
+status_weak_desc	This fighter takes 50% increased damage from the next instance of damage.
+status_guard_name	Guard
+status_guard_desc	Until this fighter's next turn, all incoming damage is reduced by 25%.
+status_monkbuff_name	Blessing of Might
+status_monkbuff_desc	Grants a 25% damage increase. Lasts for 3 turns.
+status_solemnvowbuff_name	Solemn Vow
+status_solemnvowbuff_desc	Grants a 50% damage increase for your next turn.
+status_righteousfurybuff_name	Righteous Fury
+status_righteousfurybuff_desc	Grants a 25% damage increase for your next turn.
+status_increasedcritchance_name	Luck of the Draw
+status_increasedcritchance_desc	Gain 35% increased Critical Hit chance. Lasts for 3 turns.
+status_jolted_name	Jolted
+status_jolted_desc	This fighter takes 8 damage after being attacked. Lasts for 3 turns.
+status_thunderfangbuff_name	Thunder Fang
+status_thunderfangbuff_desc	Grants a 50% damage increase for your next turn.
+status_thorny_name	Thorny
+status_thorny_desc	Each time this fighter is attacked, their attacker takes 10 damage. Lasts for 3 turns.
+status_feeble_name	Feeble
+status_feeble_desc	This fighter deals 25% reduced daamge. Lasts 2 turns.
+status_aggro_name	Take Aggro
+status_aggro_desc	All enemies are forced to target this fighter. Lasts 1 turn.
+status_eyeinthesky_name	Eye in the Sky
+status_eyeinthesky_desc	Gain 2 additional AP at the start of your turn. Lasts 2 turns.

@@ -1,0 +1,111 @@
+skill_bloodyslash_name	Bloody Slash
+skill_bloodyslash_desc	Deals *calc_base_dmg* damage. #sacrifice#Sacrifices#endkeyword# *sacrifice_percent* health.
+skill_bloodyslash_bloodthirstydesc	Deals *calc_base_dmg* damage. Recovers *regen_percent* Health.
+skill_cleave_name	Cleave
+skill_cleave_desc	Deals *calc_base_dmg* damage to all enemies. #sacrifice#Sacrifices#endkeyword# *sacrifice_percent* health. Builds *args_0*% #bloodthirsty#Bloodlust#endkeyword# for each enemy hit.
+skill_cleave_bloodthirstydesc	Deals *calc_base_dmg* damage to all enemies. Recovers *args_1_percent* Health for each enemy hit.
+skill_deathsbite_name	Death's Bite
+skill_deathsbite_desc	Deals *calc_base_dmg* damage. If an enemy is killed with this Skill, builds *args_0*% #bloodthirsty#Bloodlust#endkeyword#.
+skill_deathsbite_bloodthirstydesc	Deals *calc_base_dmg* damage. If an enemy is killed with this Skill, Recovers *args_1_percent* Health.
+skill_defensivestance_name	Defensive Stance
+skill_defensivestance_desc	Increases damage resistance until your next turn. If attacked, builds *args_0*% #bloodthirsty#Bloodlust#endkeyword#.
+skill_defensivestance_bloodthirstydesc	Increases damage resistance until your next turn.
+skill_lacerate_name	Lacerate
+skill_lacerate_desc	Deals *calc_base_dmg* damage and Applies #wound#Wound#endkeyword#. #sacrifice#Sacrifices#endkeyword# *sacrifice_percent* health.
+skill_lacerate_bloodthirstydesc	Deals *calc_base_dmg* damage and Applies #wound#Wound#endkeyword#. Recovers *regen_percent* Health.
+skill_lastresort_name	Last Resort
+skill_lastresort_desc	Deals *calc_base_dmg* damage. #sacrifice#Sacrifices#endkeyword# *sacrifice_percent* health.
+skill_lastresort_bloodthirstydesc	Deals *calc_base_dmg* damage. Recovers *regen_percent* Health.
+skill_overkill_name	Overkill
+skill_overkill_desc	After 1 turn, deals *calc_base_dmg* damage. During #bloodthirsty#Bloodthirsty#endkeyword#, deals *calc_conditional_dmg* damage instead.
+skill_overkill_bloodthirstydesc	After 1 turn, deals *calc_conditional_dmg* damage.
+skill_bkselfbuff_name	What Doesn't Kill You
+skill_bkselfbuff_desc	Grants a 25% damage Buff for the next 3 turns. #sacrifice#Sacrifices#endkeyword# *sacrifice_percent* health.
+skill_bkselfbuff_bloodthirstydesc	Grants a 25% damage Buff for the next 3 turns.
+skill_eviscerate_name	Eviscerate
+skill_eviscerate_desc	Deals *calc_base_dmg* damage. If target is #wound#Wounded#endkeyword#, Guarantees a Critical Hit and builds *args_0*% #bloodthirsty#Bloodlust#endkeyword#.
+skill_eviscerate_bloodthirstydesc	Deals *calc_base_dmg* damage. If target is #wound#Wounded#endkeyword#, Guarantees a Critical Hit. Recovers *regen_percent* Health.
+skill_thintheirranks_name	Thin Their Ranks
+skill_thintheirranks_desc	Deals *calc_base_dmg* damage to a single target and *calc_adjacent_dmg* damage to adjacent enemies.
+skill_thintheirranks_bloodthirstydesc	Deals *calc_base_dmg* damage to a single target and *calc_adjacent_dmg* damage to adjacent enemies. Recovers *regen_percent* Health.
+
+skill_backstab_name	Backstab
+skill_backstab_desc	Deals *calc_base_dmg* damage and applies #wound#Wound#endkeyword#. Deals *calc_conditional_dmg* against targets at full health.
+skill_bladeflurry_name	Blade Flurry
+skill_bladeflurry_desc	Deals *calc_base_dmg* damage 3 times.
+skill_blowdart_name	Blow Dart
+skill_blowdart_desc	Deals *calc_base_dmg* damage and applies 2 #poison#Poison#endkeyword#
+skill_crossslash_name	Cross Slash
+skill_crossslash_desc	Deals *calc_base_dmg* damage 2 times. Does not remove #weak#Weak#endkeyword#.
+skill_envenomweapon_name	Envenom Weapon
+skill_envenomweapon_desc	For the next 3 turns each time you attack an enemy, apply #poison#Poison#endkeyword# to them.
+skill_fanofknives_name	Fan of Knives
+skill_fanofknives_desc	Deals *calc_base_dmg* damage to all enemies 2 times.
+skill_twistknife_name	Twist the Knife
+skill_twistknife_desc	Deals *calc_base_dmg* damage. #consume#Consumes#endkeyword# #wound#Wound#endkeyword# to deal 75 damage instead.
+skill_vitalstrike_name	Vital Strike
+skill_vitalstrike_desc	Deals *calc_base_dmg* damage and applies #weak#Weak#endkeyword#.
+skill_luckofthedraw_name	Luck of the Draw
+skill_luckofthedraw_desc	Gain increased Critical Hit Chance For the next 3 turns.
+skill_winninghand_name	Winning Hand
+skill_winninghand_desc	Deals *calc_base_dmg* damage. If this is a Critical Hit, retriggers attack up to 2 times.
+
+skill_restoration_name	Blessing of Restoration
+skill_restoration_desc	Heals the targeted ally by *heal_percent*.
+skill_revival_name	Blessing of Revival
+skill_revival_desc	Revives the targeted ally with *heal_percent* Health.
+skill_might_name	Blessing of Might
+skill_might_desc	Gives all allies a 25% damage increase for the next 3 turns.
+skill_unity_name	Blessing of Unity
+skill_unity_desc	Heals all allies by *heal_percent*.
+skill_purification_name	Blessing of Purification
+skill_purification_desc	Removes all negative statuses on the targeted ally.
+skill_smite_name	Smite
+skill_smite_desc	Deals *calc_base_dmg* damage. Channels 1 #divinity#Divinity#endkeyword#.
+skill_consecration_name	Consecration
+skill_consecration_desc	Deals *calc_base_dmg* damage to a random enemy 3 times. Channels 1 #divinity#Divinity#endkeyword#.
+skill_solemnvow_name	Solemn Vow
+skill_solemnvow_desc	Grants a damage increase for your next turn and Channels 2 #divinity#Divinity#endkeyword#.
+skill_divinejustice_name	Divine Justice
+skill_divinejustice_desc	Deals *calc_base_dmg* damage to all enemies and Heals all allies by *heal_percent*.
+skill_judgementday_name	Judgement Day
+skill_judgementday_desc	Deals *calc_base_dmg* damage. Channels 2 #divinity#Divinity#endkeyword#.
+
+skill_electriceye_name	Electric Eye
+skill_electriceye_desc	Applies #jolted#Jolted#endkeyword#.\nChannels #sabertooth_form#Sabertooth Form <sprite=0>#endkeyword#.
+skill_thunderfang_name	Thunder Fang
+skill_thunderfang_desc	Deals *calc_base_dmg* damage. If the target is #jolted#Jolted#endkeyword#, grants a damage increase for your next turn.
+skill_savageslashes_name	Savage Slashes
+skill_savageslashes_desc	Deals *calc_base_dmg* damage. 2 times.\n#icon_sabertooth# : Hits 3 times instead.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_savageslashes_bonusdesc	Deals *calc_base_dmg* damage. 2 times.\n#bonus##icon_sabertooth# : Hits 3 times instead.#endkeyword#\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_relentlessassault_name	Relentless Assault
+skill_relentlessassault_desc	Deals *calc_base_dmg* damage. #variable_cost#X#endkeyword# times.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+
+skill_toughskin_name	Tough Skin
+skill_toughskin_desc	Gain *args_0* Armor. Gain #thorny#Thorny#endkeyword#.\nChannels #mammoth_form#Mammoth Form <sprite=1>#endkeyword#.
+skill_bloodyroar_name	Bloody Roar
+skill_bloodyroar_desc	Applies #feeble#Feeble#endkeyword# to all enemies.\n#icon_mammoth# : #aggro#Takes Aggro#endkeyword#.
+skill_bloodyroar_bonusdesc	Applies #feeble#Feeble#endkeyword# to all enemies.\n#bonus##icon_mammoth# : #aggro#Takes Aggro#endkeyword#.
+skill_revenge_name	Revenge
+skill_revenge_desc	Deals *calc_base_dmg* damage.\n#icon_mammoth# : Deal *calc_conditional_dmg* Damage if attacked last turn.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_revenge_bonusdesc	Deals *calc_base_dmg* damage.\n#bonus##icon_mammoth# : Deal *calc_conditional_dmg* Damage if attacked last turn.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+
+skill_eyeinthesky_name	Eye in the Sky
+skill_eyeinthesky_desc	Gain 2 additional AP at the start of your next 2 turns.\nChannels #eagle_form#Eagle Form <sprite=2>#endkeyword#.
+skill_divebomb_name	Divebomb
+skill_divebomb_desc	Deals *calc_base_dmg* damage.\n#icon_eagle# : Spends *args_0* more AP to attack again.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_divebomb_bonusdesc	Deals *calc_base_dmg* damage.\n#bonus##icon_eagle# : Spends *args_0* more AP to attack again.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_iceage_name	Ice Age
+skill_iceage_desc	Your allies gain *args_0* AP.\n#icon_eagle# : They gain *args_1* AP instead.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_iceage_bonusdesc	Your allies gain *args_0* AP.\n#bonus##icon_eagle# : They gain *args_1* AP instead.\nReturns to #base_form#Base Form <sprite=3>#endkeyword#.
+skill_secondwind_name	Second Wind
+skill_secondwind_desc	Deals *calc_base_dmg* damage.\n#icon_eagle# : Take another turn. (Cannot be used twice in a row)
+skill_secondwind_bonusdesc	Deals *calc_base_dmg* damage.\n#bonus##icon_eagle# : Take another turn. (Cannot be used twice in a row)
+
+skill_attack_name	Basic Attack
+skill_guard_name	Guard
+skill_enemylightattack_name	Light Attack
+skill_enemyheavyattack_name	Heavy Attack
+skill_enemyguard_name	Guard
+skill_enemyshieldslam_name	Shield Slam
+skill_enemybolster_name	Bolster

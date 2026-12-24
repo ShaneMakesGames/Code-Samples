@@ -1,0 +1,28 @@
+status_strong_basic_attacks_name	Empowered Attacks
+status_strong_basic_attacks_desc	Basic Attacks deal more damage.
+status_second_basic_attack_name	2nd Impact
+status_second_basic_attack_desc	Your Basic Attack hits twice.
+status_lifesteal_attacks_name	Lifestealing Attacks
+status_lifesteal_attacks_desc	Restore 10% Health on Basic Attacks.
+status_ap_on_basic_attack_name	Energized Attacks
+status_ap_on_basic_attack_desc	Gain 1 additional AP on Basic Attacks.
+status_ap_on_battle_start_name	Energized Start
+status_ap_on_battle_start_desc	Start battle with 1 additional AP.
+status_ap_each_turn_name	Energized Turn
+status_ap_each_turn_desc	Gain 1 additional AP each turn.
+status_ap_on_take_damage_name	No Pain No Gain
+status_ap_on_take_damage_desc	Gain 1 AP each time you take damage.
+status_survivor_name	Survivor
+status_survivor_desc	When below 50% Health, take less damage the lower your health is.
+status_second_chance_name	Second Chance
+status_second_chance_desc	The first time you take lethal damage, survive at 1 HP.
+status_aegis_protection_name	Aegis Protection
+status_aegis_protection_desc	The first time you drop below 50% Health, gain 20 Armor.
+status_armored_guard_name	Armored Guard
+status_armored_guard_desc	Guard also grants 10 Armor.
+status_wound_expert_name	Wound Expert
+status_wound_expert_desc	Higher damage when attacking Wounded targets.
+status_critical_expert_name	Critical Expert
+status_critical_expert_desc	Higher damage when landing Critical Hits.
+status_deathwish_name	Deathwish
+status_deathwish_desc	Higher damage when below 30% health.

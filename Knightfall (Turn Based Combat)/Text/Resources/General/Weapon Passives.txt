@@ -1,0 +1,43 @@
+status_increased_damage_based_on_hp_lost_name	 Ritual Blade
+status_increased_damage_based_on_hp_lost_desc	Deals more Damage the lower your Health is.
+status_base_attacks_build_bloodlust_name	Trusty Claymore
+status_base_attacks_build_bloodlust_desc	Basic Attack builds a Small amount of Bloodlust.
+status_gain_armor_on_sacrifice_name	Bastard Sword
+status_gain_armor_on_sacrifice_desc	Whenever you Sacrifice Health, gain 15 Armor.
+status_no_lifesteal_in_bloodthirsty_name	Marauder Axe
+status_no_lifesteal_in_bloodthirsty_desc	Deals even greater Damage while in Bloodthirsty, but no longer gains Lifesteal.
+status_faster_bloodlust_name	Hungry Blade
+status_faster_bloodlust_desc	Whenever you build Bloodlust, gain 50% more.
+
+status_throwing_knife_name	Throwing Daggers
+status_throwing_knife_desc	Each time you deal Damage, throw a dagger at a random Enemy.
+status_more_poison_name	Serpent Blades
+status_more_poison_desc	Activates Envenom Weapon on battle start. Every stack of Poison applied is doubled.
+status_ap_on_debuff_enemy_name	Charged Switchblade
+status_ap_on_debuff_enemy_desc	Gain 1 AP each time you debuff an enemy.
+status_apply_random_debuff_on_crit_name	Lucky Kukri
+status_apply_random_debuff_on_crit_desc	+10% Critical Chance. Each time you land a Critical Hit, apply a random Debuff to the target.
+status_targeted_name	Hunting Knife
+status_targeted_desc	Enemies take more damage for each consecutive attack they've taken from you. This buff resets when attacking a new enemy.
+
+status_divinity_damage_name	Gauntlets of Absolution
+status_divinity_damage_desc	For each Divinity currently channeled, grants a stacking Damage increase.
+status_ap_on_spend_divinity_name	Staff of Good Fortune
+status_ap_on_spend_divinity_desc	Gain 1 AP each time you spend Divinity.
+status_righteous_fury_name	Versatile Pole
+status_righteous_fury_desc	Using healing skills grants a Damage increase for your next turn.
+spend_divinity_for_health_regen_name	Protective Gauntlets
+spend_divinity_for_health_regen_desc	When you reach 3 Divinity, instantly spends them to grant all allies a healing over time status.
+status_healing_also_cleanses_name	Purifying Staff
+status_healing_also_cleanses_desc	Whenever you heal an ally, also cleanse them of any negative statuses.
+
+status_stronger_jolted_name	Path of Storms
+status_stronger_jolted_desc	Start in Eagle Form. Your Jolted effects deal increased daamge.
+status_ap_at_battle_start_name	Path of Flight
+status_ap_at_battle_start_desc	Start in Eagle Form. Start with Eye in the Sky active.
+status_multihits_additional_hit_name	Path of Savagery
+status_multihits_additional_hit_desc	Start in Sabertooth Form. Your multi-hitting attacks hit 1 additional time.
+status_jolted_hits_all_enemies_name	Path of Lightning
+status_jolted_hits_all_enemies_desc	Start in Sabertooth Form. Your Jolted effects damage ALL enemies.
+status_stronger_revenge_name	Path of Revenge
+status_stronger_revenge_desc	Start in Mammoth Form. Deal increased damage after receiving damage last turn.
